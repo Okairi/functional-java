@@ -1,0 +1,29 @@
+
+public class Main {
+    public static void main(String[] args) {
+
+        /*aquí hacemos uso de la clase anonima
+        Animal animal = new Animal() {
+
+
+            @Override
+            public void hacerSonido() {
+                System.out.println("Hacer sonido");
+            }
+        };
+
+        animal.hacerSonido();*/
+    // para usar herencia en una clase anonima, se hace de esta forma
+        // si se necesita llamar el metodo se hace despues
+        // del fin de las llaves de este mismo
+          new Vehiculo(){
+            private String marca;
+            private String modelo;
+
+
+                public void arrancar(){
+                    System.out.println("Estoy arrancando");
+                }
+        }.arrancar();
+    }
+}
